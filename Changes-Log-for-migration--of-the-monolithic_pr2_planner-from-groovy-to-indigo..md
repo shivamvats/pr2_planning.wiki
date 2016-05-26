@@ -13,7 +13,7 @@ I expect the step 1 to mostly involve boilerplate code, for which I am using [ca
 Packages whose debian source are not available through apt-get:
 
 1. leatherman : groovy(catkin) version available in aurone's [account](https://github.com/aurone/leatherman/tree/groovy). He also has the indigo version.
-2. sbpl_geometry_utils: groovy(catkin) version available at sbpl's [account](https://github.com/sbpl/sbpl_geometry_utils. It doesn't seem to have an indigo version.
+2. sbpl_geometry_utils: groovy(catkin) version available at sbpl's [account](https://github.com/sbpl/sbpl_geometry_utils). It doesn't seem to have an indigo version.
 
 Dependencies available via apt-get:
 
