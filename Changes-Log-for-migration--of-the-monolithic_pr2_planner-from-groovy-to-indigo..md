@@ -14,6 +14,7 @@ Packages whose debian source are not available through apt-get:
 
 1. leatherman : groovy(catkin) version available in aurone's [account](https://github.com/aurone/leatherman/tree/groovy). He also has the indigo version.
 2. sbpl_geometry_utils: groovy(catkin) version available at sbpl's [account](https://github.com/sbpl/sbpl_geometry_utils). It doesn't seem to have an indigo version.
+3. sbpl_manipulation_components: Only groovy(rosbuild) version available at [bcohen](https://github.com/bcohen/sbpl_manipulation/tree/groovy). It requires to be only linked with moveit_distance_field. Note that there is no library of this name as distance_field is a subfolder of moveit and I had to pass the absolute path to the library through find_library (which is the recommended way to do so).
 
 Dependencies available via apt-get:
 
