@@ -3,7 +3,9 @@ Welcome to the pr2_planning wiki!
 This wiki is not only about the monolithic_pr2_planner but also documents the changes I made in its dependencies while migration.
 
 I plan to do the migration in two steps:
+
 1. Migrate from rosbuild (groovy) to catkin (groovy).
+
 2. Migrate from catkin(groovy) to catkin(indigo).
 
 I expect the step 1 to mostly involve boilerplate code, for which I am using [catkinize](https://github.com/ros-infrastructure/catkinize) package.
