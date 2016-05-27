@@ -22,7 +22,7 @@ Dependencies available via apt-get:
 
 1. geometric_shapes: All versions avaialble.
 2. pr2_arm_kinematics: All versions available as part of pr2_kinematics stack/metapackage. However there is no groovy(catkin) version.
-3. arm_navigation_msgs * : Package has been deprecated and is available as part of the [arm_navigation](http://wiki.ros.org/arm_navigation?distro=groovy) stack. Its replacement is the [Moveit](http://moveit.ros.org/) package.
+3. arm_navigation_msgs * : Package has been deprecated and is available as part of the [arm_navigation](http://wiki.ros.org/arm_navigation?distro=groovy) stack. Its replacement is the [Moveit](http://moveit.ros.org/) package. [Following](https://github.com/aurone/leatherman/commit/d3f35134b1878bd821f4073f16b61ea27814670c) is an example of porting to Moveit.
 
 
 *: Potential difficult issues.
