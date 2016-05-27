@@ -25,4 +25,4 @@ Dependencies available via apt-get:
 3. arm_navigation_msgs * : Package has been deprecated and is available as part of the [arm_navigation](http://wiki.ros.org/arm_navigation?distro=groovy) stack. Its replacement is the [Moveit](http://moveit.ros.org/) package.
 
 
-* : Potential difficult issues.
+*: Potential difficult issues.
