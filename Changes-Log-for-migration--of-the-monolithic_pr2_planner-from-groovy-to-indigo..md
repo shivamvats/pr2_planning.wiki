@@ -19,4 +19,6 @@ Packages whose debian source are not available through apt-get:
 Dependencies available via apt-get:
 
 1. geometric_shapes: All versions avaialble.
+2. pr2_arm_kinematics: All versions available as part of pr2_kinematics stack/metapackage. However there is no groovy(catkin) version.
+3. arm_navigation_msgs: Package has been deprecated and is available as part of the [arm_navigation](http://wiki.ros.org/arm_navigation?distro=groovy) stack.
 
