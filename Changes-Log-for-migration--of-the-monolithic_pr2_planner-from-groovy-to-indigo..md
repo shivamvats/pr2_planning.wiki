@@ -10,6 +10,10 @@ I plan to do the migration in two steps:
 
 I expect the step 1 to mostly involve boilerplate code, for which I am using [catkinize](https://github.com/ros-infrastructure/catkinize) package.
 
+#### Note
+
+1. Packages with minimal dependencies: leatherman, sbpl_geometry_utils
+
 ## 1. Rosbuild to Catkin (groovy)
 
 Packages whose debian source are not available through apt-get:
