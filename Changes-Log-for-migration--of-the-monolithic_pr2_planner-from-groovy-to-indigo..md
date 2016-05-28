@@ -12,7 +12,7 @@ I expect the step 1 to mostly involve boilerplate code, for which I am using [ca
 
 #### Note
 
-1. Packages with minimal dependencies: leatherman, sbpl_geometry_utils
+1. Packages with minimal dependencies: leatherman, sbpl_geometry_utils, ikfast_pr2 (on orocos_kdl)
 
 ## 1. Rosbuild to Catkin (groovy)
 
@@ -27,6 +27,7 @@ Dependencies available via apt-get:
 1. geometric_shapes: All versions avaialble.
 2. pr2_arm_kinematics: All versions available as part of pr2_kinematics stack/metapackage. However there is no groovy(catkin) version.
 3. arm_navigation_msgs * : Package has been deprecated and is available as part of the [arm_navigation](http://wiki.ros.org/arm_navigation?distro=groovy) stack. Its replacement is the [Moveit](http://moveit.ros.org/) package. [Following](https://github.com/aurone/leatherman/commit/d3f35134b1878bd821f4073f16b61ea27814670c) is an example of porting to Moveit.
+4. orocos_kdl : It is the replacement of `kdl` package and all versions are available.
 
 
 *: Potential difficult issues.
