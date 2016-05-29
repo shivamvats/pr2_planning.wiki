@@ -27,6 +27,8 @@ Dependencies available via apt-get:
 1. geometric_shapes: All versions avaialble.
 2. pr2_arm_kinematics: All versions available as part of pr2_kinematics stack/metapackage. However there is no groovy(catkin) version.
 3. arm_navigation_msgs * : Package has been deprecated and is available as part of the [arm_navigation](http://wiki.ros.org/arm_navigation?distro=groovy) stack. Its replacement is the [Moveit](http://moveit.ros.org/) package. [Following](https://github.com/aurone/leatherman/commit/d3f35134b1878bd821f4073f16b61ea27814670c) is an example of porting to Moveit.
+
+There has been a change in API in the moveit_msgs port of arm_navigation msgs, at least in `OrientedBoundedBox.h`. Better to use [arm_navigation_msgs](https://github.com/shivamvats/arm_navigation_msgs) and upgrade to [moveit_msgs](https://github.com/ros-planning/moveit_msgs) if need be.
 4. orocos_kdl : It is the replacement of `kdl` package and all versions are available.
 
 
