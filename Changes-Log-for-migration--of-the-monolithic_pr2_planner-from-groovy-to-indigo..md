@@ -20,10 +20,7 @@ Packages whose debian source are not available through apt-get:
 
 1. leatherman : groovy(catkin) version available in aurone's [account](https://github.com/aurone/leatherman/tree/groovy). He also has the indigo version.
 2. sbpl_geometry_utils: groovy(catkin) version available at sbpl's [account](https://github.com/sbpl/sbpl_geometry_utils). It doesn't seem to have an indigo version.
-3. sbpl_manipulation_components: Only groovy(rosbuild) version available at [bcohen](https://github.com/bcohen/sbpl_manipulation/tree/groovy). It requires to be only linked with moveit_distance_field. Note that there is no library of this name as distance_field is a subfolder of moveit and I had to pass the absolute path to the library through find_library (which is the recommended way to do so).
-Note: I figured this out. It is part of the moveit_core package. I am supposed to inlcude and link moveit_core. `distance_field` will be found out by CMake. However, `sbpl_manipulation_components` uses the feurte version of distance_field and API has changed in hydro/indigo.
-
-Dependencies available via apt-get:
+3. sbpl_manipulation_components: Only groovy(rosbuild) version available at [bcohen](https://github.com/bcohen/sbpl_manipulation/tree/groovy). It requires the library `distance_field` available as a package of the metapackage `moveit_core`. The [groovy_catkin branch](https://github.com/shivamvats/sbpl_manipulation/tree/groovy_catkin) works with `ros-groovy-moveit-core`. It is basically the catkinze version of the groovy branch.
 
 1. geometric_shapes: All versions avaialble.
 
@@ -34,7 +31,7 @@ There has been a change in API in the moveit_msgs port of arm_navigation msgs, a
 
 4. orocos_kdl : It is the replacement of `kdl` package and all versions are available.
 
-5. distance_field: It is available as part of the moveit_core package.The only issue is that our code seems to be using a feurte version of it, and there has been some API change.
+5. distance_field: It is available as part of the moveit_core package. The groovy version works.
 
 
 *: Potential difficult issues.
