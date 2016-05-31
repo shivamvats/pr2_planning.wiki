@@ -20,7 +20,7 @@ I expect the step 1 to mostly involve boilerplate code, for which I am using [ca
 
 1. leatherman : groovy(catkin) version available in aurone's [account](https://github.com/aurone/leatherman/tree/groovy). He also has the indigo version.
 
-2. sbpl_geometry_utils: groovy(catkin) version available at sbpl's [account](https://github.com/sbpl/sbpl_geometry_utils). It doesn't seem to have an indigo version.
+2. sbpl_geometry_utils: groovy(catkin) version available at sbpl's [account](https://github.com/sbpl/sbpl_geometry_utils). It doesn't seem to have an indigo version. For `pr2_collision_checker`, I am using an older version of the master in `groovy_catkin`. I have basically removed a few commits that introduced API changes in sbpl_collision_checker`.
 
 3. sbpl_manipulation_components: Only groovy(rosbuild) version available at [bcohen](https://github.com/bcohen/sbpl_manipulation/tree/groovy). It requires the library `distance_field` available as a package of the metapackage `moveit_core`. The [groovy_catkin branch](https://github.com/shivamvats/sbpl_manipulation/tree/groovy_catkin) works with `ros-groovy-moveit-core`. It is basically the catkinized version of the groovy branch.
 
