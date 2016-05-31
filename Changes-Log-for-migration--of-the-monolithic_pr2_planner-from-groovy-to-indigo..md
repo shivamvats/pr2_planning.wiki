@@ -22,13 +22,13 @@ I expect the step 1 to mostly involve boilerplate code, for which I am using [ca
 
 2. sbpl_geometry_utils: groovy(catkin) version available at sbpl's [account](https://github.com/sbpl/sbpl_geometry_utils). It doesn't seem to have an indigo version.
 
-3. sbpl_manipulation_components: Only groovy(rosbuild) version available at [bcohen](https://github.com/bcohen/sbpl_manipulation/tree/groovy). It requires the library `distance_field` available as a package of the metapackage `moveit_core`. The [groovy_catkin branch](https://github.com/shivamvats/sbpl_manipulation/tree/groovy_catkin) works with `ros-groovy-moveit-core`. It is basically the catkinze version of the groovy branch.
+3. sbpl_manipulation_components: Only groovy(rosbuild) version available at [bcohen](https://github.com/bcohen/sbpl_manipulation/tree/groovy). It requires the library `distance_field` available as a package of the metapackage `moveit_core`. The [groovy_catkin branch](https://github.com/shivamvats/sbpl_manipulation/tree/groovy_catkin) works with `ros-groovy-moveit-core`. It is basically the catkinized version of the groovy branch.
 
-4. pr2_arm_kinematics/pr2_kinematics: Depends on `arm_navigation` metapackage whose packages are now part of `Moveit`, including `kinematics_base`, `kinematics_msgs`, etc. Hence, I am using the [hydro version](https://github.com/shivamvats/pr2_kinematics/tree/hydro-devel), which has migrated to `Moveit`.
+4. pr2_arm_kinematics/pr2_kinematics: Depends on `arm_navigation` metapackage whose packages are now part of `Moveit`, including `kinematics_base`, `kinematics_msgs`, etc. Hence, I am using the [hydro version](https://github.com/shivamvats/pr2_kinematics/tree/hydro-devel), which has migrated to `Moveit`. Its hydro version also works for indigo. 
 
 5. pviz: [pviz](https://github.com/shivamvats/pviz/tree/groovy_catkin) works on groovy_catkin.
 
-6. pr2_collision_checker: Catkinized version [here](https://github.com/shivamvats/pr2_collision_checker/tree/groovy_catkin). Depends on `pr2_arm_navigation`.
+6. pr2_collision_checker: Catkinized version [here](https://github.com/shivamvats/pr2_collision_checker/tree/groovy_catkin). Depends on `pr2_arm_navigation`. Doesn't have an indigo version. It doesn't work with hyrdo version of pr2_kinematics. **Should I migrate `pr2_collision_checker`'s API to hydro of `pr2_kinematics` or should I migrate groovy branch of `pr2_kinematics`  to `Moveit` from `navigation`?**
 
 
 #### Dependencies available via apt-get:
