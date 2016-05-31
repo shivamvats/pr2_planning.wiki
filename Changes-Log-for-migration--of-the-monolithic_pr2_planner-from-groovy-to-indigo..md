@@ -19,8 +19,12 @@ I expect the step 1 to mostly involve boilerplate code, for which I am using [ca
 #### Packages whose debian source are not available through apt-get:
 
 1. leatherman : groovy(catkin) version available in aurone's [account](https://github.com/aurone/leatherman/tree/groovy). He also has the indigo version.
+
 2. sbpl_geometry_utils: groovy(catkin) version available at sbpl's [account](https://github.com/sbpl/sbpl_geometry_utils). It doesn't seem to have an indigo version.
+
 3. sbpl_manipulation_components: Only groovy(rosbuild) version available at [bcohen](https://github.com/bcohen/sbpl_manipulation/tree/groovy). It requires the library `distance_field` available as a package of the metapackage `moveit_core`. The [groovy_catkin branch](https://github.com/shivamvats/sbpl_manipulation/tree/groovy_catkin) works with `ros-groovy-moveit-core`. It is basically the catkinze version of the groovy branch.
+
+4. pr2_collision_checker: Catkinized version [here](https://github.com/shivamvats/pr2_collision_checker/tree/groovy_catkin). Depends on `arm_navigation` metapackage whose packages are now part of `Moveit`, including `kinematics_base`, `kinematics_msgs`.
 
 #### Dependencies available via apt-get:
 1. geometric_shapes: All versions avaialble.
@@ -35,6 +39,9 @@ There has been a change in API in the moveit_msgs port of arm_navigation msgs, a
 5. distance_field: It is available as part of the moveit_core package. The groovy version works.
 
 pviz
+kinematics_msgs
+kinematics_base
+common_rosdeps
 pr2_arm_kinematics
 pr2_collision_checker
 bfs3d
