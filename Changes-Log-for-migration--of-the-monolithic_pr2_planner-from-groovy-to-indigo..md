@@ -46,9 +46,9 @@ There has been a change in API in the moveit_msgs port of arm_navigation msgs, a
 
 5. distance_field: It is available as part of the moveit_core package. The groovy version works.
 
+6. costmap_2d: Part of the `navigation` stack. All versions available except `groovy(Catkin)`.
 
-bfs3d
-kinematics_msgs
+
 sbpl
 costmap_2d
 *: Potential difficult issues.
