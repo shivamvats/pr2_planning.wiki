@@ -11,13 +11,13 @@ I plan to do the migration in two steps:
 I expect the step 1 to mostly involve boilerplate code, for which I am using [catkinize](https://github.com/ros-infrastructure/catkinize) package.
 
 #### Note
-
+deb http://us.archive.ubuntu.com/ubuntu vivid main universe
 1. Packages with minimal dependencies: leatherman, sbpl_geometry_utils, ikfast_pr2 (on orocos_kdl)
 
 ## 1. Rosbuild to Catkin (groovy)
 
 #### Packages whose debian source are not available through apt-get:
-
+deb http://us.archive.ubuntu.com/ubuntu vivid main universe
 1. leatherman : groovy(catkin) version available in aurone's [account](https://github.com/aurone/leatherman/tree/groovy). He also has the indigo version.
 
 2. sbpl_geometry_utils: groovy(catkin) version available at sbpl's [account](https://github.com/sbpl/sbpl_geometry_utils). It doesn't seem to have an indigo version. For `pr2_collision_checker`, I am using an older version of the master in `groovy_catkin`. I have basically removed a few commits that introduced API changes in sbpl_collision_checker`.
@@ -49,6 +49,8 @@ There has been a change in API in the moveit_msgs port of arm_navigation msgs, a
 6. costmap_2d: Part of the `navigation` stack. All versions available including `catkinized` version of groovy in the git repo. groovy(catkin) is available [here](https://github.com/shivamvats/navigation/tree/groovy_catkin) as a reduced navigation metapackage.
 
 7. kinematics_msgs: It is available as part of `moveit_msgs`. **Should I migrate to moveit or use a catkinized version?**
+
+8. ompl: ros-groovy-ompl does not work with the code. Install a highter version via apt-get.
 
 
 sbpl
