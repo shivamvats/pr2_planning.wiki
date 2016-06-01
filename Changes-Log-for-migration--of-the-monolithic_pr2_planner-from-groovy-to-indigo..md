@@ -48,7 +48,7 @@ There has been a change in API in the moveit_msgs port of arm_navigation msgs, a
 
 6. costmap_2d: Part of the `navigation` stack. All versions available including `catkinized` version of groovy in the git repo. groovy(catkin) is available [here](https://github.com/shivamvats/navigation/tree/groovy_catkin) as a reduced navigation metapackage.
 
-7. kinematics_msgs: 
+7. kinematics_msgs: It is available as part of `moveit_msgs`. **Should I migrate to moveit or use a catkinized version?**
 
 
 sbpl
