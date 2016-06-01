@@ -28,7 +28,8 @@ I expect the step 1 to mostly involve boilerplate code, for which I am using [ca
 
 5. pviz: [pviz](https://github.com/shivamvats/pviz/tree/groovy_catkin) works on groovy_catkin.
 
-6. pr2_collision_checker: Catkinized version [here](https://github.com/shivamvats/pr2_collision_checker/tree/groovy_catkin). Depends on `pr2_arm_navigation`. Doesn't have an indigo version. It doesn't work with hyrdo version of pr2_kinematics. **Should I migrate `pr2_collision_checker`'s API to hydro of `pr2_kinematics` or should I migrate groovy branch of `pr2_kinematics`  to `Moveit` from `navigation`?**
+6. pr2_collision_checker: Catkinized version [here](https://github.com/shivamvats/pr2_collision_checker/tree/groovy_catkin). Depends on `pr2_arm_navigation`. Doesn't have an indigo version. It doesn't work with hyrdo version of pr2_kinematics. **Should I migrate `pr2_collision_checker`'s API to hydro of `pr2_kinematics` or should I migrate groovy branch of `pr2_kinematics`  to `Moveit` from `navigation`?** 
+**I migrated `pr2_collision_checker` to hydro of `pr2_kinematics`.
 
 
 #### Dependencies available via apt-get:
