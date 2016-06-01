@@ -31,6 +31,8 @@ I expect the step 1 to mostly involve boilerplate code, for which I am using [ca
 6. pr2_collision_checker: Catkinized version [here](https://github.com/shivamvats/pr2_collision_checker/tree/groovy_catkin). Depends on `pr2_arm_navigation`. Doesn't have an indigo version. It doesn't work with hyrdo version of pr2_kinematics. **Should I migrate `pr2_collision_checker`'s API to hydro of `pr2_kinematics` or should I migrate groovy branch of `pr2_kinematics`  to `Moveit` from `navigation`?** 
 **I migrated `pr2_collision_checker` to hydro of `pr2_kinematics`.
 
+7. bfs3d: Part of `sbpl_manipulation`.
+
 
 #### Dependencies available via apt-get:
 1. geometric_shapes: All versions avaialble.
@@ -44,9 +46,7 @@ There has been a change in API in the moveit_msgs port of arm_navigation msgs, a
 
 5. distance_field: It is available as part of the moveit_core package. The groovy version works.
 
-pviz
 
-pr2_collision_checker
 bfs3d
 kinematics_msgs
 sbpl
