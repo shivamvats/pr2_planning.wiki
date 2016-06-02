@@ -11,7 +11,7 @@ I plan to do the migration in two steps:
 I expect the step 1 to mostly involve boilerplate code, for which I am using [catkinize](https://github.com/ros-infrastructure/catkinize) package.
 
 #### Note
-deb http://us.archive.ubuntu.com/ubuntu vivid main universe
+
 1. Packages with minimal dependencies: leatherman, sbpl_geometry_utils, ikfast_pr2 (on orocos_kdl)
 
 ## 1. Rosbuild to Catkin (groovy)
