@@ -50,9 +50,6 @@ There has been a change in API in the moveit_msgs port of arm_navigation msgs, a
 
 7. kinematics_msgs: It is available as part of `moveit_msgs`. **Should I migrate to moveit or use a catkinized version?**
 
-8. ompl: ros-groovy-ompl does not work with the code. Install a highter version via apt-get.
+8. ompl: ros-groovy-ompl does not work with the code. Install a highter version via apt-get. **I had to comment out the 2nd argument used while constructing `PathLengthOptimization` function as ompl has only one argument version. Find out the use of the 2nd one**
 
-
-sbpl
-costmap_2d
 *: Potential difficult issues.
