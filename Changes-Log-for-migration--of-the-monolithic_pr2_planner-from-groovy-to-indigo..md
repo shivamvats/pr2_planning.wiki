@@ -52,4 +52,6 @@ There has been a change in API in the moveit_msgs port of arm_navigation msgs, a
 
 8. ompl: ros-groovy-ompl does not work with the code. Install a highter version via apt-get. **I had to comment out the 2nd argument used while constructing `PathLengthOptimization` function as ompl has only one argument version. Find out the use of the 2nd one**
 
+9. octomap_mapping: Required at runtime. All versions available.
+
 *: Potential difficult issues.
