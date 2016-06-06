@@ -33,7 +33,7 @@ deb http://us.archive.ubuntu.com/ubuntu vivid main universe
 
 7. bfs3d: Part of `sbpl_manipulation`.
 
-8. costmap_2d: Part of the `navigation` stack. All versions available including `catkinized` version of groovy in the git repo. groovy(catkin) is available [here](https://github.com/shivamvats/navigation/tree/groovy_catkin) as a reduced navigation metapackage.
+8. navigation/costmap_2d: Part of the `navigation` stack. All versions available including `catkinized` version of groovy in the git repo. groovy(catkin) is available [here](https://github.com/shivamvats/navigation/tree/groovy_catkin) as a reduced navigation metapackage. This is proving to be a pain in the indigo version. There has been an API change from groovy to hydro! **What to do? Try to make code work with groovy version or port code to indigo version of navigation?**
 
 
 #### Dependencies available via apt-get:
@@ -53,5 +53,7 @@ There has been a change in API in the moveit_msgs port of arm_navigation msgs, a
 7. ompl: ros-groovy-ompl does not work with the code. Install a highter version via apt-get. **I had to comment out the 2nd argument used while constructing `PathLengthOptimization` function as ompl has only one argument version. Find out the use of the 2nd one**
 
 8. octomap_mapping: Required at runtime. All versions available.
+
+9. pcl_conversions: Being used in indigo instead of pcl/conversions.h.
 
 *: Potential difficult issues.
